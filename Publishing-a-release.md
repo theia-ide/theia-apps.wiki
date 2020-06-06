@@ -4,7 +4,7 @@ The process for publishing a new release follows the guidelines for GitHub relea
 
 - Update the version in `package.json` to the next release version
 
-- [Draft a new release](https://help.github.com/articles/creating-releases/). Set the `Tag version` set to the value of version in `package.json`, but prefixed with a `v`. `Release title` can be anything you want.
+- [Draft a new release](https://help.github.com/articles/creating-releases/). Set the `Tag version` set to the value of version in `package.json`, but prefixed with a `v`. `Release title` can be anything you want.\
 For example, if your `package.json` version is `0.1.0, your draft’s `Tag version` would be `v0.1.0`.
 
 - Once the draft release and `package.json` versions match, every CI build will update the artifacts attached to the draft.
